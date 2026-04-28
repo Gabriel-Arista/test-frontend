@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto";
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 45%, #e0f2fe 100%);
+    color: #0f172a;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../assets/fonts/RobotoCondensed-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../assets/fonts/RobotoCondensed-Bold.ttf") format("truetype");
+    font-weight: 800;
+    font-style: bold;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../assets/fonts/RobotoCondensed-Light.ttf") format("truetype");
+    font-weight: 300;
+    font-style: bold;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../assets/fonts/RobotoCondensed-Black.ttf") format("truetype");
+    font-weight: 900;
+    font-style: black;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../assets/fonts/RobotoCondensed-Thin.ttf") format("truetype");
+    font-weight: 100;
+    font-style: thin;
+}
+
+h1,h2,h3,p {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+th,
+td {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 14px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background: #bfdbfe;
+    color: #0f172a;
+    font-weight: 800;
+}
+
+input,
+select,
+button {
+    font: inherit;
+}
+
+input,
+select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #0f172a;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+button {
+    cursor: pointer;
+}
